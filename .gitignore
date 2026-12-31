@@ -3,6 +3,9 @@
 .env.*
 !.env.example
 
+# User data
+chat_history.json
+
 # Python
 __pycache__/
 *.py[cod]
