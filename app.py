@@ -1,4 +1,6 @@
 import streamlit as st
+
+st.set_page_config(page_title="AI Data Science Tutor", page_icon="🤖", layout="wide")
 import json
 import pandas as pd
 import google.generativeai as genai
@@ -58,7 +60,6 @@ if "dark_mode" not in st.session_state:
     st.session_state.dark_mode = False
 
 # ✅ Page Configuration
-st.set_page_config(page_title="AI Data Science Tutor (Created by Pratyush)", page_icon="🤖", layout="wide")
 
 # ✅ Custom Styling
 st.markdown("""
